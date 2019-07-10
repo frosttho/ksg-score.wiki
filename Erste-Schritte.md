@@ -9,3 +9,10 @@ Für die Verbindung zu CasparCG muss unter _Einstellungen_ > _Caspar-Server konf
 
 ### 2. Spielplanserver
 Wenn die Funktionalität des Spielplan-Imports verwendet werden soll, dann muss unter _Einstellungen_ > _Spielplanserver konfigurieren_ die URL und der Port des Spielplanservers eingetragen werden. Die Definitionen der Dateien können [hier](https://github.com/frosttho/ksg-score/wiki/Spielplanserver) nachgelesen werden.
+
+### 3. Caspar-Template-Zuordnung
+Um Nutzern von ksg SCORE auch die Verwendung eigener Templates zu ermöglichen, gibt es unter dem Menüpunkt _Einstellungen_ > _Caspar-Templates verwalten_ die Option, die Namen der zugrundeliegenden Caspar-Templates anzuzeigen. In der Zukunft soll es hier auch möglich sein, die Zuordnungen zu bearbeiten.
+
+## Betrieb
+
+diese Anleitung wird laufend aktualisiert.
