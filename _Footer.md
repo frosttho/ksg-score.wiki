@@ -1,1 +1,1 @@
-&copy;
+&copy; 2019 KSG Media - [Lizenz](https://github.com/frosttho/ksg-score/blob/master/LICENSE.md)
