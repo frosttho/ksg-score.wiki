@@ -8,4 +8,4 @@ Bevor ksg SCORE genutzt werden kann, müssen einige Einstellungen vorgenommen we
 Für die Verbindung zu CasparCG muss unter _Einstellungen_ > _Caspar-Server konfigurieren_ die IP-Adresse oder URL und der Port des Caspar-Servers eingetragen werden.
 
 ### 2. Spielplanserver
-Wenn die Funktionalität des Spielplan-Imports verwendet werden soll, dann muss unter _Einstellungen_ > _Spielplanserver konfigurieren_ die URL und der Port des Spielplanservers eingetragen werden. Die Definitionen der Dateien können hier nachgelesen werden.
+Wenn die Funktionalität des Spielplan-Imports verwendet werden soll, dann muss unter _Einstellungen_ > _Spielplanserver konfigurieren_ die URL und der Port des Spielplanservers eingetragen werden. Die Definitionen der Dateien können [hier](https://github.com/frosttho/ksg-score/wiki/Spielplanserver) nachgelesen werden.
